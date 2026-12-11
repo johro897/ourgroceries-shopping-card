@@ -147,6 +147,11 @@ This is a manual toggle, not auto-detected — Home Assistant's frontend has no 
 
 ## Changelog
 
+### Unreleased
+
+**Czech translation** — [#23](https://github.com/johro897/ourgroceries-shopping-card/pull/23), thanks [@ikkiecz](https://github.com/ikkiecz)
+- The card and its visual editor are available in Czech, chosen automatically from your Home Assistant language (English, Swedish and Czech are supported; anything else falls back to English)
+
 ### 1.6.0
 
 **Fixed height: follow the sections grid and scroll inside the card** — [#15](https://github.com/johro897/ourgroceries-shopping-card/issues/15)
