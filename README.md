@@ -28,6 +28,7 @@ Category grouping and suggestions both come from the separate, optional companio
 - Visual editor — entity, title, and panel layout are all configurable from the dashboard UI, YAML is optional
 - Optional panel layout for a tablet/panel-view dashboard: two columns, list on the left, an always-visible (not dropdown) suggestions column on the right that live-filters as you type
 - Theme-aware styling, no external dependencies
+- English, Swedish and Czech UI, following your Home Assistant language
 
 ![The expanded crossed-off section — uncheck, delete one, or clear all at once](screenshots/crossed_off.png)
 
@@ -146,6 +147,11 @@ This is a manual toggle, not auto-detected — Home Assistant's frontend has no 
 | Panel layout doesn't show two columns | Requires `panel: true` in the card config — see [Panel layout](#panel-layout). Looks best in an actual HA panel view but works anywhere |
 
 ## Changelog
+
+### 1.6.1
+
+**Czech translation** — [#23](https://github.com/johro897/ourgroceries-shopping-card/pull/23), thanks [@ikkiecz](https://github.com/ikkiecz)
+- The card and its visual editor are available in Czech, chosen automatically from your Home Assistant language (English, Swedish and Czech are supported; anything else falls back to English)
 
 ### 1.6.0
 
